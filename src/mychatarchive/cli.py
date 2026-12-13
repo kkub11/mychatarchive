@@ -96,7 +96,7 @@ def main():
     )
     import_p.add_argument(
         "--format",
-        choices=["chatgpt", "anthropic", "grok", "claude_code", "cursor"],
+        choices=["chatgpt", "anthropic", "grok", "claude_code", "cursor", "google_ai", "muse"],
         default=None,
         help="Export format (auto-detected if not specified)",
     )
