@@ -7,7 +7,7 @@ from typing import Iterator
 
 import ijson
 
-from mychatarchive.parsers import chatgpt, anthropic, grok, claude_code, cursor
+from mychatarchive.parsers import chatgpt, anthropic, grok, claude_code, cursor, muse, google_ai
 
 PARSERS = {
     "chatgpt": chatgpt,
@@ -15,6 +15,8 @@ PARSERS = {
     "grok": grok,
     "claude_code": claude_code,
     "cursor": cursor,
+    "muse": muse,
+    "google_ai": google_ai,
 }
 
 DIRECTORY_PARSERS = {"claude_code", "cursor"}
